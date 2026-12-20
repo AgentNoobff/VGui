@@ -1,11 +1,11 @@
 blank_issues_enabled: false
 contact_links:
   - name: Documentation
-    url: https://github.com/AgentNoobff/VGUI/wiki
+    url: https://github.com/AgentNoobff/VGui/wiki
     about: Read the complete guides and API documentation first.
   - name: Usage questions
-    url: https://github.com/AgentNoobff/VGUI/discussions
+    url: https://github.com/AgentNoobff/VGui/discussions
     about: Ask for help with integrations and API design.
   - name: Security report
-    url: https://github.com/AgentNoobff/VGUI/security/advisories/new
+    url: https://github.com/AgentNoobff/VGui/security/advisories/new
     about: Report vulnerabilities privately.

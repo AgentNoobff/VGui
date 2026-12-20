@@ -21,7 +21,7 @@ Use normal compile scope when shading:
 ```xml
 <dependency>
     <groupId>com.github.AgentNoobff</groupId>
-    <artifactId>VGUI</artifactId>
+    <artifactId>VGui</artifactId>
     <version>main-SNAPSHOT</version>
 </dependency>
 ```
@@ -120,7 +120,7 @@ When shading VGui, exclude its `velocity-plugin.json` from the final jar so Velo
 ```xml
 <filters>
     <filter>
-        <artifact>com.github.AgentNoobff:VGUI</artifact>
+        <artifact>com.github.AgentNoobff:VGui</artifact>
         <excludes>
             <exclude>velocity-plugin.json</exclude>
         </excludes>

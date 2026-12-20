@@ -52,7 +52,7 @@ Shading is available for plugins that must be self-contained. Shaded integration
 
 ## Current support baseline
 
-The current source builds with Java 25 and Velocity 4.0.0. PacketEvents, Velocity, test, Maven plugin, and GitHub Actions versions are centralized and monitored by Dependabot. See [Compatibility](Compatibility.md) for the difference between a compiled path and a live-tested combination.
+The current source builds with Java 25 and Velocity 4.4.1. PacketEvents, Velocity, test, Maven plugin, and GitHub Actions versions are centralized and monitored by Dependabot. See [Compatibility](Compatibility.md) for the difference between a compiled path and a live-tested combination.
 
 ## Project links
 

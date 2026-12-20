@@ -56,7 +56,7 @@ Protocol compatibility can make a seemingly small change operationally significa
 
 ## JitPack coordinates
 
-JitPack consumers use `com.github.AgentNoobff:VGUI`.
+JitPack consumers use `com.github.AgentNoobff:VGui`.
 
 - `main-SNAPSHOT` follows development main.
 - `vX.Y.Z` selects an immutable release tag.

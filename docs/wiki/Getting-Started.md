@@ -35,7 +35,7 @@ Add JitPack and the VGui dependency. Use `main-SNAPSHOT` while developing agains
 
 <dependency>
     <groupId>com.github.AgentNoobff</groupId>
-    <artifactId>VGUI</artifactId>
+    <artifactId>VGui</artifactId>
     <version>main-SNAPSHOT</version>
     <scope>provided</scope>
 </dependency>

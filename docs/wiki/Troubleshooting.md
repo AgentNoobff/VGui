@@ -45,7 +45,7 @@ Open the view after the player connection lifecycle is ready. Check PacketEvents
 For JitPack:
 
 - add `https://jitpack.io` as a repository;
-- use `com.github.AgentNoobff:VGUI` with `main-SNAPSHOT` or a real `vX.Y.Z` tag;
+- use `com.github.AgentNoobff:VGui` with `main-SNAPSHOT` or a real `vX.Y.Z` tag;
 - ensure the tag build succeeds on JitPack;
 - refresh Maven or Gradle snapshot caches when using `main-SNAPSHOT`.
 

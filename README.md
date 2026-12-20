@@ -68,7 +68,7 @@ VGui is available through [JitPack](https://jitpack.io). You do not need to down
 
 <dependency>
     <groupId>com.github.AgentNoobff</groupId>
-    <artifactId>VGUI</artifactId>
+    <artifactId>VGui</artifactId>
     <version>main-SNAPSHOT</version>
     <scope>provided</scope>
 </dependency>
@@ -84,7 +84,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("com.github.AgentNoobff:VGUI:main-SNAPSHOT")
+    compileOnly("com.github.AgentNoobff:VGui:main-SNAPSHOT")
 }
 ```
 
@@ -119,7 +119,7 @@ Views are reusable. Each open session receives its own `ViewContents` and `ViewC
 
 ## Compatibility
 
-VGui builds for Java 25 and Velocity 4.0.0. Dependency versions are centralized in [`pom.xml`](pom.xml) and monitored through Dependabot. The packet layer contains compatibility paths for Minecraft 1.8 through current clients, but packet changes still require live testing against the exact client, Velocity, PacketEvents, and backend combination used in production.
+VGui builds for Java 25 and Velocity 4.4.1. Dependency versions are centralized in [`pom.xml`](pom.xml) and monitored through Dependabot. The packet layer contains compatibility paths for Minecraft 1.8 through current clients, but packet changes still require live testing against the exact client, Velocity, PacketEvents, and backend combination used in production.
 
 ## Build
 

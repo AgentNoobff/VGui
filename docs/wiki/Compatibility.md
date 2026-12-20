@@ -10,7 +10,7 @@ The Maven Enforcer plugin rejects older Java and Maven environments. The GitHub 
 
 ## Velocity
 
-The project compiles against Velocity 4.0.0. Velocity 4 requires the Java 25 toolchain, so this baseline no longer runs on Java 21. The exact API version is centralized in `pom.xml`.
+The project compiles against Velocity 4.4.1. Velocity 4 requires the Java 25 toolchain, so this baseline no longer runs on Java 21. The exact API version is centralized in `pom.xml`.
 
 Compile success against Velocity does not prove every proxy build behaves identically. Test the exact Velocity release used in production.
 
@@ -47,7 +47,7 @@ Backend software can still affect packet order, inventory updates, server switch
 
 | Combination | Status |
 | --- | --- |
-| Java 25 and Velocity 4.0.0 | Build target |
+| Java 25 and Velocity 4.4.1 | Build target |
 | Standalone VGui with internally managed PacketEvents | Supported design |
 | Standalone VGui beside a separately loaded PacketEvents plugin | Integration-dependent; class-loader and listener behavior require live validation |
 | Relocated shaded VGui with explicit bootstrap | Supported design, integration-owned testing required |

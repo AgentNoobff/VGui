@@ -31,7 +31,7 @@ The files do not contain a version in their asset name. The plugin descriptor an
 <dependencies>
     <dependency>
         <groupId>com.github.AgentNoobff</groupId>
-        <artifactId>VGUI</artifactId>
+        <artifactId>VGui</artifactId>
         <version>main-SNAPSHOT</version>
         <scope>provided</scope>
     </dependency>
@@ -54,7 +54,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("com.github.AgentNoobff:VGUI:main-SNAPSHOT")
+    compileOnly("com.github.AgentNoobff:VGui:main-SNAPSHOT")
 }
 ```
 
@@ -71,7 +71,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly 'com.github.AgentNoobff:VGUI:main-SNAPSHOT'
+    compileOnly 'com.github.AgentNoobff:VGui:main-SNAPSHOT'
 }
 ```
 
